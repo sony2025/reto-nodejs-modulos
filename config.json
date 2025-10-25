@@ -1,0 +1,46 @@
+{
+  "servidor": {
+    "puerto": 3000,
+    "host": "127.0.0.1",
+    "timeout": 30000,
+    "maxConnections": 100
+  },
+  "logging": {
+    "nivel": "info",
+    "archivo": "./logs/app.log",
+    "rotacion": true,
+    "maxTamaño": "10MB",
+    "maxArchivos": 5
+  },
+  "monitoreo": {
+    "habilitado": true,
+    "intervalo": 30000,
+    "metricas": {
+      "memoria": true,
+      "cpu": true,
+      "red": true
+    }
+  },
+  "seguridad": {
+    "headers": {
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "DENY",
+      "X-XSS-Protection": "1; mode=block",
+      "Strict-Transport-Security": "max-age=31536000; includeSubDomains"
+    },
+    "rateLimiting": {
+      "habilitado": false,
+      "ventana": 900000,
+      "maxRequests": 100
+    }
+  },
+  "eventos": {
+    "maxListeners": 20,
+    "debug": false
+  },
+  "sistema": {
+    "mostrarInfo": true,
+    "formatoFecha": "es-ES",
+    "timezone": "America/Mexico_City"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "reto-nodejs-modulos",
+  "version": "1.0.0",
+  "description": "Proyecto educativo para aprender sobre módulos de Node.js con servidor HTTP y sistema de eventos",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "servidor": "node reto-modulos-mejorado.js",
+    "dev": "nodemon reto-modulos-mejorado.js",
+    "demo": "node demo.js --rapida",
+    "demo-completa": "node demo.js --completa",
+    "test": "echo \"Proyecto educativo - Sin tests definidos\" && exit 1"
+  },
+  "keywords": [
+    "nodejs",
+    "modules",
+    "http",
+    "events",
+    "educational",
+    "server"
+  ],
+  "author": "Sonia Bullock",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.0"
+  }
+}

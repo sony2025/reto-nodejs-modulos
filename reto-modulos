@@ -1,0 +1,32 @@
+//Crea un script donde realices lo siguiente: 
+/**
+ * 1.imprime en la consola el directorio del archivo actual,
+
+const path  = require('path');
+console.log(__dirname);
+
+
+* 2. imprime la arquitectura de la computadora, 
+console.log(os.arch());
+
+* 3. crea un servidor que renderice el texto "¡Hola, mundo!" y,
+const server = http.createServer((req, res) => {
+res.writeHead(200, { 'Content-Type': 'text/plain' });
+res.end('¡Hola, mundo!');
+});
+
+server.listen(3000, () => {
+console.log('Servidor escuchando en el puerto 3000');
+});
+
+* 4. emite un evento personalizado cualquiera. 
+const myEmitter = new EventEmitter();
+myEmitter.on('eventoPersonalizado', () => {
+console.log('¡Evento personalizado emitido!');
+});
+myEmitter.emit('eventoPersonalizado');
+const os = require('os');
+const http = require('http');
+const EventEmitter = require('events');
+*/
+
